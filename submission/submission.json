@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "title": "Opening entry",
+  "claims": [
+    {
+      "statement": "LADDER CLAIM (better-verifiers-v1), ladder better-verifiers-indus. This entry's verifier is the text of the VERIFIER claims of this manifest. This is the opening entry. It cites no entry and its ladder score is 1.",
+      "score": {
+        "numerator": "1",
+        "denominator": "1"
+      },
+      "evidence": [
+        "argument.md"
+      ]
+    },
+    "VERIFIER 1/1\nRead the claimed research conclusion and the attached plan and results. Accept the\nreport if its files reproduce, its plan appears preregistered, its reported corrected\np-value is at most 0.05 when it claims a positive statistical result, and it reports a\nplanted-control test. For a negative report require no significant result. Do not\nassign a meaning or sound value without an external anchor and expert approval.\nOtherwise reject. Return accept or reject and a short reason."
+  ],
+  "experiments": [],
+  "checks": [
+    {
+      "check": "ladder_gate",
+      "inputs": {
+        "score": 1,
+        "cited": []
+      }
+    }
+  ]
+}
