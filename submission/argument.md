@@ -1,3 +1,9 @@
-# Opening entry
+# Comparative argument against the opening
 
-This is the opening entry of the ladder. It is compared with nothing, cites nothing and has ladder score 1. Its verifier is the text of `opening.md`.
+This entry preserves the selected solver's procedure verbatim. Codex prepared this submission wrapper from the recovered proposal and independently audited failure categories. The cases are hypothetical comparisons, not code executions or measured scientific accuracy.
+
+The cited opening has ladder score 1. Cases 1, 2 and 3 isolate broad classes of false acceptance: appearance-based chronology, non-significance promoted to absence, and public data promoted to prospective evidence. Case 4 isolates the opposite error: a fully supported deterministic tooling claim rejected by irrelevant statistical requirements. These are goal-relevant corrections, not special treatment of named examples. Cases 5 and 6 check preservation of a properly supported low-power positive result and rejection of unsupported meanings.
+
+The procedure's extra conditions are scoped to the asserted claims. It retains valid positive, inconclusive, descriptive, tooling and replication work rather than rejecting everything. Its obligations are inputs of the frozen goal: authenticated trusted-service evidence and the provenance ledger, not archaeological ground truth or unavailable private knowledge supplied by this wrapper. Missing required trust evidence yields a non-acceptance rather than a claim that a scientific null was established.
+
+The argument supports comparison against the stated opening only. It does not certify universal correctness, provider-side model identity, actual decipherment, implemented infrastructure or empirical accuracy. Independent auditing found that the Astra procedure has an unresolved policy ambiguity concerning retrospective selection-adjusted inference without a pre-outcome commitment. That possible regression is disclosed for adjudication rather than asserted solved. The Fable procedure, if selected for this wrapper, retains its documented conditional-authenticity and absence-evidence limitations; these are also not asserted solved.
